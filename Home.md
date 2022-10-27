@@ -2,23 +2,23 @@
 
 TODO:
 
-- [ ] migrate happi-graph component to React
-- [ ] create egeria-ui-components and egeria-ui-core repositories
-- [ ] egeria-ui-core
-  - [ ] implement UI Skeleton
+- [x] migrate happi-graph component to React
+- [x] create egeria-ui-components and egeria-ui-core repositories
+- [x] egeria-ui-core
+  - [x] implement UI Skeleton
     - [ ] implement breadcrumbs
-  - [ ] implement routing
+  - [x] implement routing
   - [ ] user profile
   - [ ] user roles
-  - [ ] user authentication
-- [ ] egeria-ui-components
-  - [ ] extract and implement glossary component
+  - [x] user authentication
+- [x] egeria-ui-components
+  - [x] extract and implement glossary component
   - [ ] extract, implement and refactor REX component
   - [ ] extract, implement and refactor TEX component
-  - [ ] extract, implement and refactor `happi-graph` component
-  - [ ] extract, implement and refactor Asset Lineage
-  - [ ] extract, implement and refactor Asset Catalog
-  - [ ] extract, implement and refactor Asset Details
+  - [x] extract, implement and refactor `happi-graph` component
+  - [x] extract, implement and refactor Asset Lineage
+  - [x] extract, implement and refactor Asset Catalog
+  - [x] extract, implement and refactor Asset Details
 
 # egeria-ui-components
 
